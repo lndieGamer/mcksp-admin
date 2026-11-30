@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T12:45:00Z",
+ "generated_at": "2026-11-30T14:41:18Z",
  "updates": [
   {
    "slug": "3dskinlayers",
@@ -58,13 +58,13 @@
   {
    "slug": "amendments",
    "current_version": "1.21-2.1.7",
-   "candidate_version": "1.21-2.3.1",
+   "candidate_version": "1.21-2.3.2",
    "candidate_ref": {
     "source": "curseforge",
-    "file_id": 9827599,
+    "file_id": 9930489,
     "project_id": "896746"
    },
-   "published_at": "2026-11-26T14:08:27.55Z",
+   "published_at": "2026-11-30T12:44:05.27Z",
    "status": "safe",
    "blocked_by": []
   },
@@ -496,13 +496,13 @@
   {
    "slug": "doggy-talents-next",
    "current_version": "1.19.0",
-   "candidate_version": "1.19.2",
+   "candidate_version": "1.19.3",
    "candidate_ref": {
     "source": "curseforge",
-    "file_id": 9781013,
+    "file_id": 9916373,
     "project_id": "694492"
    },
-   "published_at": "2026-11-23T21:24:56.36Z",
+   "published_at": "2026-11-29T18:27:00.423Z",
    "status": "safe",
    "blocked_by": []
   },
@@ -522,13 +522,13 @@
   {
    "slug": "entity-model-features",
    "current_version": "3.2.4",
-   "candidate_version": "3.3.14",
+   "candidate_version": "3.3.15",
    "candidate_ref": {
     "source": "curseforge",
-    "file_id": 9885965,
+    "file_id": 9921707,
     "project_id": "844662"
    },
-   "published_at": "2026-11-29T09:04:34.54Z",
+   "published_at": "2026-11-29T23:50:47.98Z",
    "status": "safe",
    "blocked_by": []
   },
@@ -928,13 +928,13 @@
   {
    "slug": "reeses-sodium-options",
    "current_version": "2.2.3+mc1.21.1",
-   "candidate_version": "2.2.7-beta.1+mc1.21.1",
+   "candidate_version": "2.2.7-beta.2+mc1.21.1",
    "candidate_ref": {
     "source": "curseforge",
-    "file_id": 9804580,
+    "file_id": 9922679,
     "project_id": "511319"
    },
-   "published_at": "2026-11-25T03:22:25.867Z",
+   "published_at": "2026-11-30T01:03:25.913Z",
    "status": "safe",
    "blocked_by": []
   },
@@ -1116,14 +1116,14 @@
   {
    "slug": "sophisticated-core",
    "current_version": "1.4.82",
-   "candidate_version": "1.5.43",
+   "candidate_version": "1.5.44",
    "candidate_ref": {
     "source": "modrinth",
-    "version_id": "h272jVeM",
+    "version_id": "rgBL8ySN",
     "project_id": "nmoqTijg",
-    "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/h272jVeM/sophisticatedcore-1.21.1-1.5.43.2504.jar"
+    "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/rgBL8ySN/sophisticatedcore-1.21.1-1.5.44.2506.jar"
    },
-   "published_at": "2026-11-25T08:20:55.270132Z",
+   "published_at": "2026-11-29T13:10:23.062500Z",
    "status": "safe",
    "blocked_by": []
   },
