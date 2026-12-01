@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T14:41:18Z",
+ "generated_at": "2026-12-01T22:01:52Z",
  "updates": [
   {
    "slug": "3dskinlayers",
@@ -392,13 +392,13 @@
   {
    "slug": "create-propulsion-simulated",
    "current_version": "1.1.5",
-   "candidate_version": "2.0",
+   "candidate_version": "2.1",
    "candidate_ref": {
     "source": "curseforge",
-    "file_id": 9879806,
+    "file_id": 9949658,
     "project_id": "1522736"
    },
-   "published_at": "2026-11-28T23:43:44.007Z",
+   "published_at": "2026-12-01T15:11:03.98Z",
    "status": "safe",
    "blocked_by": []
   },
@@ -457,13 +457,13 @@
   {
    "slug": "creativecore",
    "current_version": "2.13.42",
-   "candidate_version": "2.13.56",
+   "candidate_version": "2.13.57",
    "candidate_ref": {
     "source": "curseforge",
-    "file_id": 9788664,
+    "file_id": 9949478,
     "project_id": "257814"
    },
-   "published_at": "2026-11-24T09:43:48.133Z",
+   "published_at": "2026-12-01T14:57:02.03Z",
    "status": "safe",
    "blocked_by": []
   },
@@ -642,13 +642,13 @@
   {
    "slug": "geckolib",
    "current_version": "4.9.2",
-   "candidate_version": "4.9.5",
+   "candidate_version": "4.9.6",
    "candidate_ref": {
     "source": "curseforge",
-    "file_id": 9843659,
+    "file_id": 9939003,
     "project_id": "388172"
    },
-   "published_at": "2026-11-27T08:40:21.577Z",
+   "published_at": "2026-11-30T21:52:19.907Z",
    "status": "safe",
    "blocked_by": []
   },
@@ -981,13 +981,13 @@
   {
    "slug": "selene",
    "current_version": "1.21.1-3.3.2",
-   "candidate_version": "1.21.1-3.8.5",
+   "candidate_version": "1.21.1-3.9.0",
    "candidate_ref": {
     "source": "curseforge",
-    "file_id": 9780727,
+    "file_id": 9933423,
     "project_id": "499980"
    },
-   "published_at": "2026-11-23T21:11:15.743Z",
+   "published_at": "2026-11-30T16:32:09.217Z",
    "status": "safe",
    "blocked_by": []
   },
