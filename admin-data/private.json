@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T22:01:52Z",
+ "generated_at": "2026-12-03T03:15:59Z",
  "updates": [
   {
    "slug": "3dskinlayers",
@@ -58,13 +58,13 @@
   {
    "slug": "amendments",
    "current_version": "1.21-2.1.7",
-   "candidate_version": "1.21-2.3.2",
+   "candidate_version": "1.21-2.3.4",
    "candidate_ref": {
     "source": "curseforge",
-    "file_id": 9930489,
+    "file_id": 9967262,
     "project_id": "896746"
    },
-   "published_at": "2026-11-30T12:44:05.27Z",
+   "published_at": "2026-12-02T12:40:28.02Z",
    "status": "safe",
    "blocked_by": []
   },
@@ -718,6 +718,19 @@
    "blocked_by": []
   },
   {
+   "slug": "kiwi",
+   "current_version": "15.8.7+neoforge",
+   "candidate_version": "15.8.9+neoforge",
+   "candidate_ref": {
+    "source": "curseforge",
+    "file_id": 9975988,
+    "project_id": "303657"
+   },
+   "published_at": "2026-12-02T19:39:03.87Z",
+   "status": "safe",
+   "blocked_by": []
+  },
+  {
    "slug": "ksyxis",
    "current_version": "1.4.3",
    "candidate_version": "1.4.6",
@@ -981,13 +994,13 @@
   {
    "slug": "selene",
    "current_version": "1.21.1-3.3.2",
-   "candidate_version": "1.21.1-3.9.0",
+   "candidate_version": "1.21.1-3.9.2",
    "candidate_ref": {
     "source": "curseforge",
-    "file_id": 9933423,
+    "file_id": 9960768,
     "project_id": "499980"
    },
-   "published_at": "2026-11-30T16:32:09.217Z",
+   "published_at": "2026-12-02T02:26:49.817Z",
    "status": "safe",
    "blocked_by": []
   },
