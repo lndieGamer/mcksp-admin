@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T12:45:14Z",
+ "generated_at": "2026-12-06T12:43:15Z",
  "updates": [
   {
    "slug": "3dskinlayers",
@@ -418,13 +418,13 @@
   {
    "slug": "create-sound-of-steam",
    "current_version": "0.8.2+1.21.1",
-   "candidate_version": "0.9.2.1+1.21.1",
+   "candidate_version": "0.9.2.2+1.21.1",
    "candidate_ref": {
     "source": "curseforge",
-    "file_id": 9277058,
+    "file_id": 10078534,
     "project_id": "1196142"
    },
-   "published_at": "2026-10-21T13:10:57.983Z",
+   "published_at": "2026-12-06T06:32:31.523Z",
    "status": "safe",
    "blocked_by": []
   },
@@ -1143,14 +1143,14 @@
   {
    "slug": "ssrd",
    "current_version": "1.8.5",
-   "candidate_version": "2.1.0",
+   "candidate_version": "2.1.1-beta",
    "candidate_ref": {
     "source": "modrinth",
-    "version_id": "jwAbL8a9",
+    "version_id": "1yrCelAs",
     "project_id": "fJ183v3D",
-    "url": "https://cdn.modrinth.com/data/fJ183v3D/versions/jwAbL8a9/SSRD-2.1.0-1.21.1.jar"
+    "url": "https://cdn.modrinth.com/data/fJ183v3D/versions/1yrCelAs/SSRD-2.1.1-beta-1.21.1.jar"
    },
-   "published_at": "2026-11-27T21:50:47.666317Z",
+   "published_at": "2026-12-05T16:12:17.426191Z",
    "status": "safe",
    "blocked_by": []
   },
