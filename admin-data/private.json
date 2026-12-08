@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T14:23:32Z",
+ "generated_at": "2026-12-08T14:59:51Z",
  "updates": [
   {
    "slug": "3dskinlayers",
@@ -274,13 +274,13 @@
   {
    "slug": "create-better-fps",
    "current_version": "1.1.4",
-   "candidate_version": "1.1.5",
+   "candidate_version": "1.1.6",
    "candidate_ref": {
     "source": "curseforge",
-    "file_id": 8908301,
+    "file_id": 10136007,
     "project_id": "1217518"
    },
-   "published_at": "2026-09-18T01:30:13.587Z",
+   "published_at": "2026-12-08T12:39:51.547Z",
    "status": "safe",
    "blocked_by": []
   },
@@ -666,6 +666,19 @@
    "blocked_by": []
   },
   {
+   "slug": "jade",
+   "current_version": "15.10.6+neoforge",
+   "candidate_version": "15.11.0+neoforge",
+   "candidate_ref": {
+    "source": "curseforge",
+    "file_id": 10124526,
+    "project_id": "324717"
+   },
+   "published_at": "2026-12-08T00:01:00.55Z",
+   "status": "safe",
+   "blocked_by": []
+  },
+  {
    "slug": "jade-addons",
    "current_version": "6.1.0+neoforge",
    "candidate_version": "6.1.2+neoforge",
@@ -759,26 +772,26 @@
   {
    "slug": "lets-do-brewery-farm-charm-compat",
    "current_version": "2.1.9",
-   "candidate_version": "2.1.14",
+   "candidate_version": "2.1.15",
    "candidate_ref": {
     "source": "curseforge",
-    "file_id": 9747405,
+    "file_id": 10131498,
     "project_id": "1038106"
    },
-   "published_at": "2026-11-22T07:53:35.927Z",
+   "published_at": "2026-12-08T07:48:26.203Z",
    "status": "safe",
    "blocked_by": []
   },
   {
    "slug": "lets-do-farm-charm",
    "current_version": "1.1.23",
-   "candidate_version": "1.1.30",
+   "candidate_version": "1.1.31",
    "candidate_ref": {
     "source": "curseforge",
-    "file_id": 9747393,
+    "file_id": 10130911,
     "project_id": "1038103"
    },
-   "published_at": "2026-11-22T07:52:32.533Z",
+   "published_at": "2026-12-08T06:52:03.57Z",
    "status": "safe",
    "blocked_by": []
   },
@@ -941,13 +954,13 @@
   {
    "slug": "reeses-sodium-options",
    "current_version": "2.2.3+mc1.21.1",
-   "candidate_version": "2.2.7-beta.2+mc1.21.1",
+   "candidate_version": "2.2.7+mc1.21.1",
    "candidate_ref": {
     "source": "curseforge",
-    "file_id": 9922679,
+    "file_id": 10136245,
     "project_id": "511319"
    },
-   "published_at": "2026-11-30T01:03:25.913Z",
+   "published_at": "2026-12-08T12:51:23.143Z",
    "status": "safe",
    "blocked_by": []
   },
@@ -1089,13 +1102,13 @@
   {
    "slug": "sodium",
    "current_version": "0.8.13-beta.2+mc1.21.1",
-   "candidate_version": "0.8.14-beta.3+mc1.21.1",
+   "candidate_version": "0.8.14+mc1.21.1",
    "candidate_ref": {
     "source": "curseforge",
-    "file_id": 9877478,
+    "file_id": 10124939,
     "project_id": "394468"
    },
-   "published_at": "2026-11-28T21:19:28.417Z",
+   "published_at": "2026-12-08T00:27:00.373Z",
    "status": "safe",
    "blocked_by": []
   },
