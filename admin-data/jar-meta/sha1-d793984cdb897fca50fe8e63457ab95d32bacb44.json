@@ -1,0 +1,25 @@
+{
+ "size_bytes": 510293,
+ "meta": {
+  "status": "ok",
+  "notes": [],
+  "loader_version": "[1,)",
+  "mods": [
+   {
+    "mod_id": "sodium_dynamic_lights",
+    "version": "2.0.0+1.21.1-neoforge",
+    "display_name": "Sodium Dynamic Lights",
+    "embedded": false,
+    "dependencies": [
+     {
+      "mod_id": "minecraft",
+      "type": "required",
+      "version_range": "[1.21.1,1.22)",
+      "side": "BOTH",
+      "ordering": "NONE"
+     }
+    ]
+   }
+  ]
+ }
+}

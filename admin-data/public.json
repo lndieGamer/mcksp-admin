@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T14:59:51Z",
+ "generated_at": "2026-12-09T17:28:07Z",
  "notices": [],
  "pack": {
   "version": "1.0.0",
@@ -1936,7 +1936,7 @@
    "date_added": "2026-08-08T16:34:48+02:00",
    "date_updated": "2026-08-19T13:24:08+02:00",
    "parse_status": "ok",
-   "status": "current"
+   "status": "update_safe"
   },
   {
    "slug": "enchantment-descriptions",

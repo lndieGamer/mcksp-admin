@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T14:59:51Z",
+ "generated_at": "2026-12-09T17:28:07Z",
  "updates": [
   {
    "slug": "3dskinlayers",
@@ -507,6 +507,19 @@
    "blocked_by": []
   },
   {
+   "slug": "dynamiclights-reforged",
+   "current_version": "1.0.9",
+   "candidate_version": "2.0.0+1.21.1-neoforge",
+   "candidate_ref": {
+    "source": "curseforge",
+    "file_id": 10148785,
+    "project_id": "551736"
+   },
+   "published_at": "2026-12-08T22:45:04.623Z",
+   "status": "safe",
+   "blocked_by": []
+  },
+  {
    "slug": "enchantment-descriptions",
    "current_version": "21.1.10",
    "candidate_version": "21.1.11",
@@ -522,40 +535,40 @@
   {
    "slug": "entity-model-features",
    "current_version": "3.2.4",
-   "candidate_version": "3.3.15",
+   "candidate_version": "3.3.16",
    "candidate_ref": {
     "source": "curseforge",
-    "file_id": 9921707,
+    "file_id": 10152426,
     "project_id": "844662"
    },
-   "published_at": "2026-11-29T23:50:47.98Z",
+   "published_at": "2026-12-09T00:29:41.243Z",
    "status": "safe",
    "blocked_by": []
   },
   {
    "slug": "entity-texture-features-fabric",
    "current_version": "7.1",
-   "candidate_version": "7.2.8",
+   "candidate_version": "7.2.9",
    "candidate_ref": {
     "source": "curseforge",
-    "file_id": 9883831,
+    "file_id": 10151970,
     "project_id": "568563"
    },
-   "published_at": "2026-11-29T05:47:31.543Z",
+   "published_at": "2026-12-09T00:03:40.253Z",
    "status": "safe",
    "blocked_by": []
   },
   {
    "slug": "entityculling",
    "current_version": "1.10.5",
-   "candidate_version": "1.12.2",
+   "candidate_version": "1.12.3",
    "candidate_ref": {
     "source": "modrinth",
-    "version_id": "8uamSG2K",
+    "version_id": "pp9lpd91",
     "project_id": "NNAgCjsB",
-    "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/8uamSG2K/entityculling-neoforge-1.12.2-mc1.21.1.jar"
+    "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/pp9lpd91/entityculling-neoforge-1.12.3-mc1.21.1.jar"
    },
-   "published_at": "2026-11-22T14:39:57.714814Z",
+   "published_at": "2026-12-08T19:50:07.099046Z",
    "status": "safe",
    "blocked_by": []
   },
@@ -954,13 +967,13 @@
   {
    "slug": "reeses-sodium-options",
    "current_version": "2.2.3+mc1.21.1",
-   "candidate_version": "2.2.7+mc1.21.1",
+   "candidate_version": "2.2.9+mc1.21.1",
    "candidate_ref": {
     "source": "curseforge",
-    "file_id": 10136245,
+    "file_id": 10158855,
     "project_id": "511319"
    },
-   "published_at": "2026-12-08T12:51:23.143Z",
+   "published_at": "2026-12-09T08:59:49.55Z",
    "status": "safe",
    "blocked_by": []
   },
@@ -1102,54 +1115,54 @@
   {
    "slug": "sodium",
    "current_version": "0.8.13-beta.2+mc1.21.1",
-   "candidate_version": "0.8.14+mc1.21.1",
+   "candidate_version": "0.8.15+mc1.21.1",
    "candidate_ref": {
     "source": "curseforge",
-    "file_id": 10124939,
+    "file_id": 10139633,
     "project_id": "394468"
    },
-   "published_at": "2026-12-08T00:27:00.373Z",
+   "published_at": "2026-12-08T16:07:15.407Z",
    "status": "safe",
    "blocked_by": []
   },
   {
    "slug": "sodium-extra",
    "current_version": "0.9.3+mc1.21.1",
-   "candidate_version": "0.9.6-beta.2+mc1.21.1",
+   "candidate_version": "0.9.7+mc1.21.1",
    "candidate_ref": {
     "source": "curseforge",
-    "file_id": 9886578,
+    "file_id": 10140836,
     "project_id": "447673"
    },
-   "published_at": "2026-11-29T10:06:18.993Z",
+   "published_at": "2026-12-08T17:21:50.83Z",
    "status": "safe",
    "blocked_by": []
   },
   {
    "slug": "sophisticated-backpacks",
    "current_version": "3.25.74",
-   "candidate_version": "3.26.25",
+   "candidate_version": "3.26.26",
    "candidate_ref": {
     "source": "modrinth",
-    "version_id": "7DcHlWYj",
+    "version_id": "CLOS6U47",
     "project_id": "TyCTlI4b",
-    "url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/7DcHlWYj/sophisticatedbackpacks-1.21.1-3.26.25.2272.jar"
+    "url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/CLOS6U47/sophisticatedbackpacks-1.21.1-3.26.26.2281.jar"
    },
-   "published_at": "2026-12-07T09:55:57.580992Z",
+   "published_at": "2026-12-09T08:20:43.028514Z",
    "status": "safe",
    "blocked_by": []
   },
   {
    "slug": "sophisticated-core",
    "current_version": "1.4.82",
-   "candidate_version": "1.5.46",
+   "candidate_version": "1.5.49",
    "candidate_ref": {
     "source": "modrinth",
-    "version_id": "nSlqipzg",
+    "version_id": "SK3rLYCp",
     "project_id": "nmoqTijg",
-    "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/nSlqipzg/sophisticatedcore-1.21.1-1.5.46.2518.jar"
+    "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/SK3rLYCp/sophisticatedcore-1.21.1-1.5.49.2524.jar"
    },
-   "published_at": "2026-12-07T09:56:06.198400Z",
+   "published_at": "2026-12-09T08:06:13.637163Z",
    "status": "safe",
    "blocked_by": []
   },
@@ -1262,13 +1275,13 @@
   {
    "slug": "yungs-better-caves",
    "current_version": "1.21.1-NeoForge-3.1.4",
-   "candidate_version": "1.21.1-NeoForge-3.1.6",
+   "candidate_version": "1.21.1-NeoForge-3.1.7",
    "candidate_ref": {
     "source": "curseforge",
-    "file_id": 8806071,
+    "file_id": 10163464,
     "project_id": "340583"
    },
-   "published_at": "2026-09-04T10:46:24.167Z",
+   "published_at": "2026-12-09T14:09:16.663Z",
    "status": "safe",
    "blocked_by": []
   },
