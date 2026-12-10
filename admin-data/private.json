@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-09T17:28:07Z",
+ "generated_at": "2026-12-10T19:00:36Z",
  "updates": [
   {
    "slug": "3dskinlayers",
    "current_version": "1.11.2",
-   "candidate_version": "1.11.4",
+   "candidate_version": "1.12.0",
    "candidate_ref": {
     "source": "modrinth",
-    "version_id": "GJTnQGfe",
+    "version_id": "OoBtZ9io",
     "project_id": "zV5r3pPn",
-    "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/GJTnQGfe/skinlayers3d-neoforge-1.11.4-mc1.21.1.jar"
+    "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/OoBtZ9io/skinlayers3d-neoforge-1.12.0-mc1.21.1.jar"
    },
-   "published_at": "2026-10-18T17:14:50.228403Z",
+   "published_at": "2026-12-09T20:44:31.382380Z",
    "status": "safe",
    "blocked_by": []
   },
@@ -58,13 +58,13 @@
   {
    "slug": "amendments",
    "current_version": "1.21-2.1.7",
-   "candidate_version": "1.21-2.3.5",
+   "candidate_version": "1.21-2.3.6",
    "candidate_ref": {
     "source": "curseforge",
-    "file_id": 10047749,
+    "file_id": 10172043,
     "project_id": "896746"
    },
-   "published_at": "2026-12-05T00:33:42.247Z",
+   "published_at": "2026-12-09T19:55:55.36Z",
    "status": "safe",
    "blocked_by": []
   },
@@ -666,6 +666,19 @@
    "blocked_by": []
   },
   {
+   "slug": "iceberg",
+   "current_version": "1.3.2",
+   "candidate_version": "1.3.3",
+   "candidate_ref": {
+    "source": "curseforge",
+    "file_id": 10170717,
+    "project_id": "520110"
+   },
+   "published_at": "2026-12-09T18:58:25.707Z",
+   "status": "safe",
+   "blocked_by": []
+  },
+  {
    "slug": "immersive-paintings",
    "current_version": "0.7.8",
    "candidate_version": "0.8.2",
@@ -1020,13 +1033,13 @@
   {
    "slug": "selene",
    "current_version": "1.21.1-3.3.2",
-   "candidate_version": "1.21.1-3.9.3",
+   "candidate_version": "1.21.1-3.9.4",
    "candidate_ref": {
     "source": "curseforge",
-    "file_id": 10089577,
+    "file_id": 10183502,
     "project_id": "499980"
    },
-   "published_at": "2026-12-06T15:58:50.403Z",
+   "published_at": "2026-12-10T06:19:15.073Z",
    "status": "safe",
    "blocked_by": []
   },
