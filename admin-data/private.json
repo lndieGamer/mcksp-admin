@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T20:09:24Z",
+ "generated_at": "2026-12-15T23:55:08Z",
  "updates": [
   {
    "slug": "3dskinlayers",
@@ -915,13 +915,13 @@
   {
    "slug": "particle-rain",
    "current_version": "4.0.0-beta.10",
-   "candidate_version": "4.0.4",
+   "candidate_version": "4.0.5",
    "candidate_ref": {
     "source": "curseforge",
-    "file_id": 9707371,
+    "file_id": 10314710,
     "project_id": "421897"
    },
-   "published_at": "2026-11-19T23:18:23.497Z",
+   "published_at": "2026-12-14T22:51:33.06Z",
    "status": "safe",
    "blocked_by": []
   },
