@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T23:55:08Z",
+ "generated_at": "2026-12-16T14:57:50Z",
  "updates": [
   {
    "slug": "3dskinlayers",
@@ -561,13 +561,13 @@
   {
    "slug": "entity-texture-features-fabric",
    "current_version": "7.1",
-   "candidate_version": "7.2.9",
+   "candidate_version": "7.2.10",
    "candidate_ref": {
     "source": "curseforge",
-    "file_id": 10151970,
+    "file_id": 10352429,
     "project_id": "568563"
    },
-   "published_at": "2026-12-09T00:03:40.253Z",
+   "published_at": "2026-12-16T09:54:23.8Z",
    "status": "safe",
    "blocked_by": []
   },
