@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T14:57:50Z",
+ "generated_at": "2026-12-17T10:40:30Z",
  "updates": [
   {
    "slug": "3dskinlayers",
@@ -246,14 +246,14 @@
   {
    "slug": "create-aeronautics-toolgun",
    "current_version": "0.3.6",
-   "candidate_version": "0.3.9",
+   "candidate_version": "0.4.0",
    "candidate_ref": {
     "source": "modrinth",
-    "version_id": "dZDerJVc",
+    "version_id": "UVJ8nuiR",
     "project_id": "5fUBLqeW",
-    "url": "https://cdn.modrinth.com/data/5fUBLqeW/versions/dZDerJVc/create_aeronautics_toolgun-0.3.9.jar"
+    "url": "https://cdn.modrinth.com/data/5fUBLqeW/versions/UVJ8nuiR/create_aeronautics_toolgun-0.4.0.jar"
    },
-   "published_at": "2026-11-06T11:09:11.623013Z",
+   "published_at": "2026-12-16T16:31:34.504958Z",
    "status": "safe",
    "blocked_by": []
   },
@@ -1128,13 +1128,13 @@
   {
    "slug": "snow-real-magic",
    "current_version": "12.2.2+neoforge",
-   "candidate_version": "12.2.8+neoforge",
+   "candidate_version": "12.2.11+neoforge",
    "candidate_ref": {
     "source": "curseforge",
-    "file_id": 9849448,
+    "file_id": 10370896,
     "project_id": "308663"
    },
-   "published_at": "2026-11-27T15:57:26.053Z",
+   "published_at": "2026-12-17T03:07:47.713Z",
    "status": "safe",
    "blocked_by": []
   },
