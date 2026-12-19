@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T10:08:56Z",
+ "generated_at": "2026-12-19T09:43:33Z",
  "updates": [
   {
    "slug": "3dskinlayers",
@@ -58,13 +58,13 @@
   {
    "slug": "amendments",
    "current_version": "1.21-2.1.7",
-   "candidate_version": "1.21-2.3.6",
+   "candidate_version": "1.21-2.3.7",
    "candidate_ref": {
     "source": "curseforge",
-    "file_id": 10172043,
+    "file_id": 10420494,
     "project_id": "896746"
    },
-   "published_at": "2026-12-09T19:55:55.36Z",
+   "published_at": "2026-12-18T20:29:05.297Z",
    "status": "safe",
    "blocked_by": []
   },
@@ -876,13 +876,13 @@
   {
    "slug": "lootr",
    "current_version": "1.21.1-1.11.38.123",
-   "candidate_version": "1.21.1-1.11.38.127",
+   "candidate_version": "1.21.1-1.11.38.128",
    "candidate_ref": {
     "source": "curseforge",
-    "file_id": 8968561,
+    "file_id": 10428478,
     "project_id": "361276"
    },
-   "published_at": "2026-09-25T01:34:36.803Z",
+   "published_at": "2026-12-19T03:42:50.42Z",
    "status": "safe",
    "blocked_by": []
   },
@@ -1181,14 +1181,14 @@
   {
    "slug": "sophisticated-core",
    "current_version": "1.4.82",
-   "candidate_version": "1.5.49",
+   "candidate_version": "1.5.51",
    "candidate_ref": {
     "source": "modrinth",
-    "version_id": "SK3rLYCp",
+    "version_id": "MeaGiakb",
     "project_id": "nmoqTijg",
-    "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/SK3rLYCp/sophisticatedcore-1.21.1-1.5.49.2524.jar"
+    "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/MeaGiakb/sophisticatedcore-1.21.1-1.5.51.2541.jar"
    },
-   "published_at": "2026-12-09T08:06:13.637163Z",
+   "published_at": "2026-12-18T12:32:13.251540Z",
    "status": "safe",
    "blocked_by": []
   },
@@ -1222,13 +1222,13 @@
   {
    "slug": "supermartijn642s-core-lib",
    "current_version": "1.1.23+a",
-   "candidate_version": "1.1.28.1",
+   "candidate_version": "1.1.29",
    "candidate_ref": {
     "source": "curseforge",
-    "file_id": 10386288,
+    "file_id": 10414239,
     "project_id": "454372"
    },
-   "published_at": "2026-12-17T16:34:15.64Z",
+   "published_at": "2026-12-18T15:43:34.54Z",
    "status": "safe",
    "blocked_by": []
   },
