@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T09:48:14Z",
+ "generated_at": "2026-12-21T11:19:13Z",
  "updates": [
   {
    "slug": "3dskinlayers",
@@ -132,6 +132,20 @@
     "url": "https://cdn.modrinth.com/data/aclfPzta/versions/triKzMKG/burnt_basic-1.10.5.4-neoforge-1.21.1.jar"
    },
    "published_at": "2026-11-23T16:05:28.559604Z",
+   "status": "safe",
+   "blocked_by": []
+  },
+  {
+   "slug": "carry-on",
+   "current_version": "2.2.6",
+   "candidate_version": "2.2.7",
+   "candidate_ref": {
+    "source": "modrinth",
+    "version_id": "K72useqg",
+    "project_id": "joEfVgkn",
+    "url": "https://cdn.modrinth.com/data/joEfVgkn/versions/K72useqg/carryon-neoforge-1.21.1-2.2.7.jar"
+   },
+   "published_at": "2026-12-20T17:59:11.188374Z",
    "status": "safe",
    "blocked_by": []
   },
@@ -1181,14 +1195,14 @@
   {
    "slug": "sophisticated-core",
    "current_version": "1.4.82",
-   "candidate_version": "1.5.51",
+   "candidate_version": "1.5.52",
    "candidate_ref": {
     "source": "modrinth",
-    "version_id": "MeaGiakb",
+    "version_id": "1LO8b7wj",
     "project_id": "nmoqTijg",
-    "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/MeaGiakb/sophisticatedcore-1.21.1-1.5.51.2541.jar"
+    "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/1LO8b7wj/sophisticatedcore-1.21.1-1.5.52.2544.jar"
    },
-   "published_at": "2026-12-18T12:32:13.251540Z",
+   "published_at": "2026-12-20T12:30:05.336400Z",
    "status": "safe",
    "blocked_by": []
   },
