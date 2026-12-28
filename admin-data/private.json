@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T10:47:32Z",
+ "generated_at": "2026-12-28T12:37:13Z",
  "updates": [
   {
    "slug": "3dskinlayers",
@@ -18,14 +18,14 @@
   {
    "slug": "advancedperipherals",
    "current_version": "0.8.0a",
-   "candidate_version": "1.21.1-0.8.2a",
+   "candidate_version": "1.21.1-0.8.3a",
    "candidate_ref": {
     "source": "modrinth",
-    "version_id": "fxjzpAbL",
+    "version_id": "u93lRsR3",
     "project_id": "SOw6jD6x",
-    "url": "https://cdn.modrinth.com/data/SOw6jD6x/versions/fxjzpAbL/AdvancedPeripherals-1.21.1-0.8.2a.jar"
+    "url": "https://cdn.modrinth.com/data/SOw6jD6x/versions/u93lRsR3/AdvancedPeripherals-1.21.1-0.8.3a.jar"
    },
-   "published_at": "2026-10-04T18:16:03.766608Z",
+   "published_at": "2026-12-27T19:24:50.332109Z",
    "status": "safe",
    "blocked_by": []
   },
@@ -58,13 +58,13 @@
   {
    "slug": "amendments",
    "current_version": "1.21-2.1.7",
-   "candidate_version": "1.21-2.3.7",
+   "candidate_version": "1.21-2.3.8",
    "candidate_ref": {
     "source": "curseforge",
-    "file_id": 10420494,
+    "file_id": 10672067,
     "project_id": "896746"
    },
-   "published_at": "2026-12-18T20:29:05.297Z",
+   "published_at": "2026-12-28T08:25:36.733Z",
    "status": "safe",
    "blocked_by": []
   },
@@ -393,13 +393,13 @@
   {
    "slug": "create-dragons-plus",
    "current_version": "1.11.4",
-   "candidate_version": "1.11.9",
+   "candidate_version": "1.11.10",
    "candidate_ref": {
     "source": "curseforge",
-    "file_id": 8900055,
+    "file_id": 10672185,
     "project_id": "1216624"
    },
-   "published_at": "2026-09-17T01:16:14.733Z",
+   "published_at": "2026-12-28T08:36:19.293Z",
    "status": "safe",
    "blocked_by": []
   },
@@ -419,13 +419,13 @@
   {
    "slug": "create-enchantment-industry",
    "current_version": "2.5.1",
-   "candidate_version": "2.5.4c",
+   "candidate_version": "2.5.5",
    "candidate_ref": {
     "source": "curseforge",
-    "file_id": 10568333,
+    "file_id": 10671322,
     "project_id": "688768"
    },
-   "published_at": "2026-12-24T05:59:24.713Z",
+   "published_at": "2026-12-28T07:20:03.497Z",
    "status": "safe",
    "blocked_by": []
   },
@@ -536,13 +536,13 @@
   {
    "slug": "doggy-talents-next",
    "current_version": "1.19.0",
-   "candidate_version": "1.19.3",
+   "candidate_version": "1.19.4",
    "candidate_ref": {
     "source": "curseforge",
-    "file_id": 9916373,
+    "file_id": 10657256,
     "project_id": "694492"
    },
-   "published_at": "2026-11-29T18:27:00.423Z",
+   "published_at": "2026-12-27T18:15:20.54Z",
    "status": "safe",
    "blocked_by": []
   },
@@ -851,13 +851,13 @@
   {
    "slug": "lets-do-farm-charm",
    "current_version": "1.1.23",
-   "candidate_version": "1.1.31",
+   "candidate_version": "1.1.32",
    "candidate_ref": {
     "source": "curseforge",
-    "file_id": 10130911,
+    "file_id": 10655890,
     "project_id": "1038103"
    },
-   "published_at": "2026-12-08T06:52:03.57Z",
+   "published_at": "2026-12-27T17:05:50Z",
    "status": "safe",
    "blocked_by": []
   },
@@ -1208,14 +1208,14 @@
   {
    "slug": "sophisticated-core",
    "current_version": "1.4.82",
-   "candidate_version": "1.5.54",
+   "candidate_version": "1.5.55",
    "candidate_ref": {
     "source": "modrinth",
-    "version_id": "NLkzWzPY",
+    "version_id": "k1nytLrS",
     "project_id": "nmoqTijg",
-    "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/NLkzWzPY/sophisticatedcore-1.21.1-1.5.54.2555.jar"
+    "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/k1nytLrS/sophisticatedcore-1.21.1-1.5.55.2561.jar"
    },
-   "published_at": "2026-12-27T09:24:41.627421Z",
+   "published_at": "2026-12-27T19:49:37.824457Z",
    "status": "safe",
    "blocked_by": []
   },
