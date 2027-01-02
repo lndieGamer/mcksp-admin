@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T11:56:25Z",
+ "generated_at": "2027-01-02T10:57:07Z",
  "updates": [
   {
    "slug": "3dskinlayers",
@@ -340,13 +340,13 @@
   {
    "slug": "create-bitterballen",
    "current_version": "1.0.2C",
-   "candidate_version": "1.1.2",
+   "candidate_version": "1.1.3",
    "candidate_ref": {
     "source": "curseforge",
-    "file_id": 10694537,
+    "file_id": 10809219,
     "project_id": "918751"
    },
-   "published_at": "2026-12-29T00:57:14.873Z",
+   "published_at": "2027-01-01T20:14:42.327Z",
    "status": "safe",
    "blocked_by": []
   },
@@ -1210,11 +1210,11 @@
    "candidate_version": "3.26.30",
    "candidate_ref": {
     "source": "modrinth",
-    "version_id": "kjwyZxEq",
+    "version_id": "YQQksilv",
     "project_id": "TyCTlI4b",
-    "url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/kjwyZxEq/sophisticatedbackpacks-1.21.1-3.26.30.2330.jar"
+    "url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/YQQksilv/sophisticatedbackpacks-1.21.1-3.26.30.2332.jar"
    },
-   "published_at": "2026-12-30T15:33:06.243504Z",
+   "published_at": "2027-01-01T21:49:35.728567Z",
    "status": "safe",
    "blocked_by": []
   },
